@@ -1,0 +1,36 @@
+# --- Expo / React Native ---
+node_modules/
+.expo/
+dist/
+npm-debug.*
+yarn-error.*
+# Android / iOS builds
+android/
+ios/
+*.apk
+*.bundle
+
+# --- FastAPI / Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.lib/
+parts/
+sdist/
+var/
+wheels/
+.pytest_cache/
+
+# --- Operating System ---
+.DS_Store
+Thumbs.db
